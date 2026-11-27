@@ -1,0 +1,44 @@
+### GET /
+GET http://localhost:8080/
+
+### GET /movies
+GET http://localhost:8080/movies
+
+### GET /movies/2
+GET http://localhost:8080/movies/2
+
+### GET /movies/genre/Comedy
+GET http://localhost:8080/movies/genre/Comedy
+
+### GET /movies?minRating=8.0
+GET http://localhost:8080/movies?minRating=8.0
+
+### GET /movies?year=2024
+GET http://localhost:8080/movies?year=2024
+
+### GET /movies?year=2024&minRating=8
+GET http://localhost:8080/movies?year=2024&minRating=8
+
+### POST /movies
+POST http://localhost:8080/movies
+Content-Type: application/json
+
+{
+  "Title": "New Film",
+  "Genre": "Drama",
+  "Year": 2025,
+  "Rating": 8.2
+}
+
+### DELETE /movies/2
+DELETE http://localhost:8080/movies/2
+
+### Ошибка
+GET http://localhost:8080/movies/abc
+
+### Ошибка
+GET http://localhost:8080/movies/999
+
+### Ошибка
+GET http://localhost:8080/unknown
+
